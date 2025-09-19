@@ -1,5 +1,6 @@
 
-# MSTKit.ConsoleHelper [![NuGet](https://img.shields.io/nuget/v/MSTKit.ConsoleHelper.svg)](https://www.nuget.org/packages/MSTKit.ConsoleHelper)
+# MSTKit.ConsoleHelper 
+[![NuGet](https://img.shields.io/nuget/v/MSTKit.ConsoleHelper.svg)](https://www.nuget.org/packages/MSTKit.ConsoleHelper)
 
 **MSTKit.ConsoleHelper** is a collection of useful console utilities for .NET CLI applications.
 
